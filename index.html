@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<!--
+  ╭─────────────────────────────────────────────────────────────╮
+  │  LOW ANGLE vol.04 — the sneaker magazine you can shop.      │
+  │  facing triangle park · amerikamura · osaka                 │
+  │  every page shot from four centimetres off the floor.       │
+  │                                                             │
+  │  concept, design & code by ghostly.grl ♥                    │
+  ╰─────────────────────────────────────────────────────────────╯
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LOW ANGLE vol.04 — sneakers, shot from the floor</title>
+  <meta name="description" content="a sneaker shop facing triangle park, amerikamura, osaka, made like a 2001 sneaker magazine. every pair is shot from four centimetres off the ground. so is everyone who buys one.">
+  <meta name="author" content="ghostly.grl">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Michroma&family=Mochiy+Pop+One&family=Bagel+Fat+One&family=Sedgwick+Ave+Display&family=Schibsted+Grotesk:wght@400..900&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/home.css">
+</head>
+<body class="is-loading" data-page="home">
+
+  <!-- ═══════════ loader: the press. four plates, cyan · magenta · yellow · black, land in register ═══════════ -->
+  <div class="ld" aria-hidden="true">
+    <div class="ld-plates">
+      <p class="ld-p ld-p--c">LOW<br>ANGLE</p>
+      <p class="ld-p ld-p--m">LOW<br>ANGLE</p>
+      <p class="ld-p ld-p--y">LOW<br>ANGLE</p>
+      <p class="ld-p ld-p--k">LOW<br>ANGLE</p>
+    </div>
+    <div class="ld-bar">
+      <p class="mono">printing vol.04 · plate <b class="js-ld-plate">C</b> · <b class="js-ld-n">0</b>/4</p>
+      <div class="ld-sw"><i class="c"></i><i class="m"></i><i class="y"></i><i class="k"></i></div>
+    </div>
+    <i class="ld-crop ld-crop--tl"></i><i class="ld-crop ld-crop--tr"></i><i class="ld-crop ld-crop--bl"></i><i class="ld-crop ld-crop--br"></i>
+  </div>
+
+  <!-- cursor: the red callout arrow every catalogue page points with -->
+  <div class="cur" aria-hidden="true"><i class="cur-a"></i><span class="cur-l">これ!</span></div>
+
+  <!-- ═══════════ header: the magazine's running head, with the page you're on ═══════════ -->
+  <header class="hd">
+    <a class="hd-logo" href="index.html" data-cur="cover"><b>LOW ANGLE</b><small>vol.04</small></a>
+    <nav class="hd-nav" aria-label="main">
+      <a href="pairs.html" data-cur="p.008"><span>01</span>pairs</a>
+      <a href="ground-shots.html" data-cur="p.024"><span>02</span>ground shots</a>
+      <a href="the-floor.html" data-cur="p.040"><span>03</span>the floor</a>
+      <a href="visit.html" data-cur="p.052"><span>04</span>visit</a>
+    </nav>
+    <div class="hd-r">
+      <p class="hd-page mono">p.<b class="js-page">001</b></p>
+      <a class="hd-box" href="box.html" data-cur="your box">box <b class="js-box">0</b></a>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ═══════════ p.001 · COVER — the cover kid crouched in front of the masthead, cover lines all over ═══════════ -->
+    <section class="cover" data-page="001" data-cur-h="cover">
+      <p class="cv-top mono"><span>amerikamura street sneaker magazine</span><span>2026.12 · vol.04</span><span>¥580</span></p>
+      <h1 class="cv-mast reg" aria-label="Low Angle"><span>LOW</span><span>ANGLE</span></h1>
+      <p class="cv-kana" aria-hidden="true">ローアングル</p>
+
+      <div class="slot slot--cut cv-kid" data-img="HOME/cover.webp" data-note="PHOTO CUT-OUT · the cover girl, skateboard up, sole to the lens"></div>
+
+      <p class="cv-line cv-line--feat"><em>特集</em><b>everything<br>shot at<br>4 cm.</b><span>the whole issue, from the floor</span></p>
+      <p class="cv-line cv-line--hot burst"><span>HOT!<br><b>6</b>pairs<br>this week</span></p>
+      <p class="cv-line cv-line--snap"><b>47</b><span>kids of amemura<br>shot from their shoes</span><em>足元スナップ</em></p>
+      <p class="cv-line cv-line--save">保存版<small>keep this issue</small></p>
+      <p class="cv-line cv-line--tag">look<br>at my<br>shoes!!</p>
+      <a class="cv-call" href="#catalog" data-cur="the six for sale"><i class="cv-call-l"></i><span><b>←これ!</b> her own pair.<br>not for sale. <em>we asked.</em></span></a>
+      <div class="cv-code" aria-hidden="true"><i class="barcode"></i><span class="mono">4 912345 678904 · 04</span></div>
+    </section>
+
+    <!-- ═══════════ p.003 · CONTENTS — every line is a door to another page ═══════════ -->
+    <section class="toc" data-page="003" data-cur-h="contents">
+      <div class="toc-hd">
+        <h2 class="toc-t reg"><span>CONTENTS</span></h2>
+        <p class="toc-kana">目次</p>
+        <p class="toc-lede">this issue was shot entirely lying down. thirty-two rolls, one sore back, six pairs, forty-seven strangers who let us lie at their feet.</p>
+      </div>
+      <ol class="toc-list">
+        <li><a href="pairs.html" data-cur="p.008"><span class="toc-p">p.008</span><b>pairs</b><em>今週の6足 · six pairs, all of them looking at you</em><i>→</i></a></li>
+        <li><a href="ground-shots.html" data-cur="p.024"><span class="toc-p">p.024</span><b>ground shots</b><em>足元スナップ · everyone who bought one, from below</em><i>→</i></a></li>
+        <li><a href="the-floor.html" data-cur="p.040"><span class="toc-p">p.040</span><b>the floor</b><em>4cmの法則 · how we shoot, and why we never stand up</em><i>→</i></a></li>
+        <li><a href="visit.html" data-cur="p.052"><span class="toc-p">p.052</span><b>visit</b><em>アメ村 map · facing triangle park, 12:00 — 21:00</em><i>→</i></a></li>
+        <li><a href="box.html" data-cur="p.060"><span class="toc-p">p.060</span><b>your box</b><em>買い物 · what you picked, ready at the counter</em><i>→</i></a></li>
+      </ol>
+    </section>
+
+    <!-- ═══════════ p.008 · CATALOGUE — this week's six, callouts, starburst prices ═══════════ -->
+    <section class="cat" id="catalog" data-page="008" data-cur-h="this week">
+      <div class="cat-hd">
+        <p class="cat-n mono">p.008 — 01</p>
+        <h2 class="cat-t reg"><span>THIS WEEK'S</span><span class="cat-six">6</span></h2>
+        <p class="cat-kana">今週の6足</p>
+        <p class="cat-lede">the catalogue gets the plain side view, so you can see the shape. the 4 cm portrait is printed on the box. sizes in cm, prices with tax. tap a price to put it in your box.</p>
+      </div>
+
+      <div class="cat-grid">
+        <article class="it it--a" data-id="muse">
+          <div class="slot slot--shoe it-ph" data-img="PAIRS/air-max-muse.webp" data-note="nike air max muse green chrome, side view cut-out"></div>
+          <p class="it-no">01</p>
+          <div class="it-info"><p class="it-brand">nike</p><h3 class="it-name">air max muse</h3><p class="it-sz mono">22 — 27 cm · green chrome</p></div>
+          <button class="it-price burst" type="button" data-cur="into the box"><span>¥24,200<small>+ box</small></span></button>
+          <p class="it-note">残りわずか<small>only 3 left</small></p>
+        </article>
+        <article class="it it--b" data-id="1906">
+          <div class="slot slot--shoe it-ph" data-img="PAIRS/1906r.webp" data-note="new balance 1906r silver/cream, side view cut-out"></div>
+          <p class="it-no">02</p>
+          <div class="it-info"><p class="it-brand">new balance</p><h3 class="it-name">1906r</h3><p class="it-sz mono">22.5 — 30 cm · silver / cream</p></div>
+          <button class="it-price burst" type="button" data-cur="into the box"><span>¥22,000<small>+ box</small></span></button>
+        </article>
+        <article class="it it--c" data-id="m66">
+          <div class="slot slot--shoe it-ph" data-img="PAIRS/mexico-66.webp" data-note="onitsuka tiger mexico 66 yellow/black, side view cut-out"></div>
+          <p class="it-no">03</p>
+          <div class="it-info"><p class="it-brand">onitsuka tiger</p><h3 class="it-name">mexico 66</h3><p class="it-sz mono">22 — 29 cm · yellow / black</p></div>
+          <button class="it-price burst" type="button" data-cur="into the box"><span>¥13,200<small>+ box</small></span></button>
+          <p class="it-note it-note--y">定番<small>the classic</small></p>
+        </article>
+        <article class="it it--d" data-id="1130">
+          <div class="slot slot--shoe it-ph" data-img="PAIRS/gel-1130.webp" data-note="asics gel-1130 cream/silver, side view cut-out"></div>
+          <p class="it-no">04</p>
+          <div class="it-info"><p class="it-brand">asics</p><h3 class="it-name">gel-1130</h3><p class="it-sz mono">23 — 29 cm · cream / silver</p></div>
+          <button class="it-price burst" type="button" data-cur="into the box"><span>¥16,500<small>+ box</small></span></button>
+        </article>
+        <article class="it it--e" data-id="xt6">
+          <div class="slot slot--shoe it-ph" data-img="PAIRS/xt-6.webp" data-note="salomon xt-6 black, side view cut-out"></div>
+          <p class="it-no">05</p>
+          <div class="it-info"><p class="it-brand">salomon</p><h3 class="it-name">xt-6</h3><p class="it-sz mono">23 — 30 cm · black / phantom</p></div>
+          <button class="it-price burst" type="button" data-cur="into the box"><span>¥27,500<small>+ box</small></span></button>
+          <p class="it-note">NEW<small>in tuesday</small></p>
+        </article>
+        <article class="it it--f" data-id="oldskool">
+          <div class="slot slot--shoe it-ph" data-img="PAIRS/old-skool.webp" data-note="vans old skool black/white, side view cut-out"></div>
+          <p class="it-no">06</p>
+          <div class="it-info"><p class="it-brand">vans</p><h3 class="it-name">old skool</h3><p class="it-sz mono">22 — 30 cm · black / white</p></div>
+          <button class="it-price burst" type="button" data-cur="into the box"><span>¥8,800<small>+ box</small></span></button>
+        </article>
+      </div>
+      <a class="btn" href="pairs.html" data-cur="p.008">all eleven pairs →</a>
+    </section>
+
+    <!-- ═══════════ p.016 · RANKING — most tried-on in the shop this month ═══════════ -->
+    <section class="rank" data-page="016" data-cur-h="ranking">
+      <div class="rank-hd">
+        <p class="rank-kana">試着ランキング</p>
+        <h2 class="rank-t reg"><span>AMEMURA</span><span>TOP 5</span></h2>
+        <p class="rank-lede">most tried on at low angle this month. we count every time someone sits on the floor to lace up.</p>
+      </div>
+      <ol class="rank-list">
+        <li data-n="412"><b class="rank-no">1</b><span class="crown" aria-hidden="true"></span><div class="slot slot--shoe rank-ph" data-img="PAIRS/air-max-muse.webp" data-note="nike air max muse green chrome, side view cut-out"></div><p class="rank-name">air max muse<small>nike</small></p><p class="rank-bar"><i></i><span><b class="js-n">0</b> try-ons</span></p></li>
+        <li data-n="355"><b class="rank-no">2</b><div class="slot slot--shoe rank-ph" data-img="PAIRS/1906r.webp" data-note="new balance 1906r silver/cream, side view cut-out"></div><p class="rank-name">1906r<small>new balance</small></p><p class="rank-bar"><i></i><span><b class="js-n">0</b> try-ons</span></p></li>
+        <li data-n="298"><b class="rank-no">3</b><div class="slot slot--shoe rank-ph" data-img="PAIRS/xt-6.webp" data-note="salomon xt-6 black, side view cut-out"></div><p class="rank-name">xt-6<small>salomon</small></p><p class="rank-bar"><i></i><span><b class="js-n">0</b> try-ons</span></p></li>
+        <li data-n="241"><b class="rank-no">4</b><div class="slot slot--shoe rank-ph" data-img="PAIRS/mexico-66.webp" data-note="onitsuka tiger mexico 66 yellow/black, side view cut-out"></div><p class="rank-name">mexico 66<small>onitsuka tiger</small></p><p class="rank-bar"><i></i><span><b class="js-n">0</b> try-ons</span></p></li>
+        <li data-n="187"><b class="rank-no">5</b><div class="slot slot--shoe rank-ph" data-img="PAIRS/gel-1130.webp" data-note="asics gel-1130 cream/silver, side view cut-out"></div><p class="rank-name">gel-1130<small>asics</small></p><p class="rank-bar"><i></i><span><b class="js-n">0</b> try-ons</span></p></li>
+      </ol>
+    </section>
+
+    <!-- ═══════════ p.024 · GROUND SHOTS — the street snap pages: every buyer, from their shoes ═══════════ -->
+    <section class="snap" data-page="024" data-cur-h="snap">
+      <div class="snap-feat">
+        <h2 class="snap-t reg" aria-label="snap"><span>SNAP</span></h2>
+        <div class="slot slot--cut snap-kid" data-img="HOME/snap.webp" data-note="PHOTO CUT-OUT · daiki mid-jump, sole to the lens"></div>
+        <p class="snap-kana">足元スナップ</p>
+        <div class="snap-data">
+          <p class="snap-name">DAIKI <span>24</span></p>
+          <dl class="mono"><dt>job</dt><dd>bike courier, namba</dd><dt>shoes</dt><dd>all white, size 28</dd><dt>point</dt><dd>"jumped off the triangle park steps eleven times for this one"</dd></dl>
+        </div>
+      </div>
+      <div class="snap-grid">
+        <figure class="sn"><div class="slot sn-ph" data-img="SNAPS/kenta.jpg" data-note="buyer from below, 4 cm, sky behind"></div><figcaption><b>KANA 23</b><span>xt-6 · "i walk everywhere"</span></figcaption></figure>
+        <figure class="sn"><div class="slot sn-ph" data-img="SNAPS/mo.jpg" data-note="buyer from below, 4 cm, on the kerb"></div><figcaption><b>MO 17</b><span>old skool · "first pair i paid for"</span></figcaption></figure>
+        <figure class="sn"><div class="slot sn-ph" data-img="SNAPS/sora.jpg" data-note="buyer from below, 4 cm, under the neon"></div><figcaption><b>SORA 21</b><span>mexico 66 · "my dad had these"</span></figcaption></figure>
+        <figure class="sn"><div class="slot sn-ph" data-img="SNAPS/nori.jpg" data-note="buyer from below, 4 cm, crossing"></div><figcaption><b>DJ NORI 34</b><span>1906r · "silver goes with everything"</span></figcaption></figure>
+        <figure class="sn"><div class="slot sn-ph" data-img="SNAPS/aki.jpg" data-note="buyer from below, 4 cm, on the bench"></div><figcaption><b>AKI 26</b><span>gel-1130 · "comfy. that's it."</span></figcaption></figure>
+        <figure class="sn"><div class="slot sn-ph" data-img="SNAPS/rin.jpg" data-note="buyer from below, 4 cm, mid-jump"></div><figcaption><b>RIN 15</b><span>air max muse · "saved for 8 months"</span></figcaption></figure>
+      </div>
+      <a class="btn btn--y" href="ground-shots.html" data-cur="p.024">all 47 ground shots →</a>
+    </section>
+
+    <!-- ═══════════ p.040 · THE 4 CM RULE — how we shoot, the lens drops as you read ═══════════ -->
+    <section class="rule" data-page="040" data-cur-h="the rule">
+      <div class="rule-stage">
+        <p class="rule-kana">4cmの法則 · lens height</p>
+        <p class="rule-big reg" aria-label="4 centimetres"><span class="js-rule-cm">170</span><small>cm</small></p>
+        <div class="rule-meter" aria-hidden="true"><i class="rule-lens"></i><span>170</span><span>120</span><span>80</span><span>40</span><span>4</span></div>
+      </div>
+      <ol class="rule-steps">
+        <li><b>1</b><h3>lie down.</h3><p>stomach on the asphalt, elbows out. nobody sees your shoes from above except you, looking down.</p></li>
+        <li><b>2</b><h3>14 mm.</h3><p>a lens wide enough that the shoe is bigger than the building behind it.</p></li>
+        <li><b>3</b><h3>don't stand up.</h3><p>zero photos taken from above, since 2019. shoes are not lunch.</p></li>
+      </ol>
+      <a class="btn btn--k" href="the-floor.html" data-cur="p.040">read the whole rule →</a>
+    </section>
+
+    <!-- ═══════════ p.048 · READER CARD — fill it in, it lands on the counter pile ═══════════ -->
+    <section class="card" data-page="048" data-cur-h="reader card">
+      <div class="card-hd">
+        <p class="card-kana">読者アンケート</p>
+        <h2 class="card-t reg"><span>READER</span><span>CARD</span></h2>
+        <p class="card-lede">everyone who walks out with a pair fills one in. the cards live on the counter, in a pile that never gets tidied. add yours.</p>
+      </div>
+      <div class="card-desk">
+        <form class="pc" autocomplete="off">
+          <p class="pc-hd"><b>LOW ANGLE</b><span>reader card · vol.04</span><i class="pc-stamp">4cm</i></p>
+          <label><span>name / tag</span><input class="pc-in" name="name" maxlength="14" placeholder="yuzu" required></label>
+          <label><span>size (cm)</span><input class="pc-in" name="size" maxlength="4" placeholder="24.5" inputmode="decimal"></label>
+          <label><span>the pair</span><select class="pc-in" name="pair"><option>air max muse</option><option>1906r</option><option>mexico 66</option><option>gel-1130</option><option>xt-6</option><option>old skool</option><option>just looking</option></select></label>
+          <button class="btn btn--r" type="submit" data-cur="send it">send to the pile →</button>
+        </form>
+        <div class="pile" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- ═══════════ p.052 · SHOP DATA — the listing box, a map of amemura, the osaka clock ═══════════ -->
+    <section class="shop" data-page="052" data-cur-h="shop data">
+      <div class="shop-map" aria-hidden="true">
+        <span class="map-st map-st--1">御堂筋 midōsuji</span>
+        <span class="map-st map-st--2">周防町筋 suō-machi</span>
+        <span class="map-st map-st--3">心斎橋筋 shinsaibashi-suji</span>
+        <i class="map-park"></i>
+        <span class="map-pin"><b>LA</b>you lie here</span>
+        <span class="map-lbl">triangle park<br>三角公園</span>
+        <span class="map-dot map-dot--1">1</span><span class="map-dot map-dot--2">2</span><span class="map-dot map-dot--3">3</span>
+      </div>
+      <div class="shop-box">
+        <p class="shop-kana">SHOP DATA</p>
+        <h2 class="shop-t reg"><span>LOW ANGLE</span></h2>
+        <dl class="shop-dl">
+          <dt>add.</dt><dd>2-18-5 nishi-shinsaibashi, chūō-ku, osaka 542-0086. facing triangle park.</dd>
+          <dt>open</dt><dd>12:00 — 21:00. closed wednesdays (we stand up on wednesdays).</dd>
+          <dt>now</dt><dd>osaka <b class="js-clock">--:--</b></dd>
+          <dt>near</dt><dd>1. the konbini with the good bench · 2. the record shop upstairs · 3. the stairs where we shoot</dd>
+          <dt>note</dt><dd>don't mind the people on the ground. they work here.</dd>
+        </dl>
+        <p class="shop-open burst"><span class="js-open">open</span></p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══════════ back cover: the full-page ad ═══════════ -->
+  <footer class="bc" data-page="064" data-cur-h="back cover">
+    <p class="bc-big reg" aria-label="get down."><span>GET</span><span>DOWN.</span></p>
+    <div class="slot slot--cut bc-mascot" data-img="HOME/lowkey.webp" data-note="DRAWING · lowkey, the shop mascot, lying on his stomach"></div>
+    <p class="bc-next"><em>次号</em>vol.05 on sale 2027.01.15<small>the issue shot in the snow</small></p>
+    <div class="bc-cols">
+      <p><a href="pairs.html">pairs</a> · <a href="ground-shots.html">ground shots</a> · <a href="the-floor.html">the floor</a> · <a href="visit.html">visit</a> · <a href="box.html">box</a></p>
+      <p class="mono">low angle · 2-18-5 nishi-shinsaibashi, osaka · 12:00 — 21:00, closed wed.</p>
+      <p class="mono">© <span class="js-year">2026</span> low angle · printed at four centimetres</p>
+      <p class="bc-sign">ghostly.grl ♥</p>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>
+<!--
+        /\_/\
+       ( o.o )   the cat reads the magazine on the floor.
+        > ^ <    the cat has seen every shoe from below.
+       /  ♥  \
+      (_|   |_)  ghostly.grl ♥
+-->

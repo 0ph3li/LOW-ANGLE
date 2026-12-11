@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<!--
+  ╭─────────────────────────────────────────────────────────────╮
+  │  LOW ANGLE vol.04 — p.008–015 · PAIRS                       │
+  │  the whole shelf, with the stock chart for every size.      │
+  │                                                             │
+  │  concept, design & code by ghostly.grl ♥                    │
+  ╰─────────────────────────────────────────────────────────────╯
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>pairs — LOW ANGLE vol.04</title>
+  <meta name="description" content="every pair on the shelf at low angle, amerikamura, osaka, with the stock chart for every size. ◎ plenty, ○ some, △ last ones, × gone.">
+  <meta name="author" content="ghostly.grl">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Michroma&family=Mochiy+Pop+One&family=Bagel+Fat+One&family=Sedgwick+Ave+Display&family=Schibsted+Grotesk:wght@400..900&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/pairs.css">
+</head>
+<body class="is-loading" data-page="pairs">
+
+  <!-- cursor: the red callout arrow -->
+  <div class="cur" aria-hidden="true"><i class="cur-a"></i><span class="cur-l">これ!</span></div>
+
+  <!-- ═══════════ header ═══════════ -->
+  <header class="hd">
+    <a class="hd-logo" href="index.html" data-cur="cover"><b>LOW ANGLE</b><small>vol.04</small></a>
+    <nav class="hd-nav" aria-label="main">
+      <a href="pairs.html" data-cur="p.008"><span>01</span>pairs</a>
+      <a href="ground-shots.html" data-cur="p.024"><span>02</span>ground shots</a>
+      <a href="the-floor.html" data-cur="p.040"><span>03</span>the floor</a>
+      <a href="visit.html" data-cur="p.052"><span>04</span>visit</a>
+    </nav>
+    <div class="hd-r">
+      <p class="hd-page mono">p.<b class="js-page">008</b></p>
+      <a class="hd-box" href="box.html" data-cur="your box">box <b class="js-box">0</b></a>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ═══════════ p.008 · opener: the section page, with the stock legend every catalogue has ═══════════ -->
+    <section class="op" data-page="008" data-cur-h="pairs">
+      <p class="op-n mono"><span>p.008 — 015</span><span>section 01</span></p>
+      <h1 class="op-t reg" aria-label="pairs"><span>PAIRS</span></h1>
+      <p class="op-kana">全<b class="js-count">11</b>足</p>
+      <p class="op-lede">the whole shelf. side views so you can see the shape; the 4 cm portrait comes printed on the box. every size has its own stock mark, the way the old catalogues did it. pick your size, we hide what we can't sell you.</p>
+      <div class="legend">
+        <p class="legend-t">how to read this page<em>在庫の見かた</em></p>
+        <ul>
+          <li><b>◎</b>plenty</li>
+          <li><b>○</b>some</li>
+          <li><b>△</b>last ones</li>
+          <li><b>×</b>gone</li>
+        </ul>
+      </div>
+      <p class="op-burst burst"><span>tax<br><b>IN</b>cl.</span></p>
+    </section>
+
+    <!-- ═══════════ the toolbar: brand, your size, order ═══════════ -->
+    <div class="tb" role="toolbar" aria-label="filter the pairs">
+      <div class="tb-g tb-brands" aria-label="brand"></div>
+      <label class="tb-g tb-size"><span>my size</span>
+        <select class="js-size"><option value="">any</option></select>
+      </label>
+      <label class="tb-g tb-sort"><span>order</span>
+        <select class="js-sort">
+          <option value="no">catalogue no.</option>
+          <option value="lo">price ↑</option>
+          <option value="hi">price ↓</option>
+          <option value="try">most tried on</option>
+        </select>
+      </label>
+      <p class="tb-n mono"><b class="js-shown">11</b> / <span class="js-count">11</span> pairs</p>
+    </div>
+
+    <!-- ═══════════ p.009–015 · the shelf ═══════════ -->
+    <section class="shelf" data-page="010" data-cur-h="the shelf">
+      <div class="grid js-grid"></div>
+      <!-- the empty slot at the end of the shelf is an ad, like every catalogue had -->
+      <a class="ad" href="visit.html" data-cur="p.052">
+        <p class="ad-k">取り寄せ</p>
+        <p class="ad-t">size not on the shelf?</p>
+        <p class="ad-b">lie down at the counter and say it. we order it in. <b>7 days.</b></p>
+        <p class="ad-s mono">advertisement · low angle · 2-18-5 nishi-shinsaibashi</p>
+      </a>
+      <p class="none">nothing in that size right now. <b>lie down at the counter</b>, we'll check the back.</p>
+    </section>
+
+    <!-- ═══════════ p.015 · the small print ═══════════ -->
+    <section class="fine" data-page="015" data-cur-h="small print">
+      <p class="fine-kana">注意</p>
+      <ul>
+        <li><b>try them on the floor.</b> there's a bench, but nobody uses it. the mirror is 30 cm high on purpose.</li>
+        <li><b>sizes are in cm,</b> japanese sizing. half sizes from 22.5 to 28.</li>
+        <li><b>holds:</b> put a pair in your box and we keep it at the counter for 48 hours.</li>
+        <li><b>no returns on worn soles.</b> we'll know. we look at soles all day.</li>
+      </ul>
+      <a class="btn btn--r" href="box.html" data-cur="your box">open your box →</a>
+    </section>
+
+  </main>
+
+  <!-- ═══════════ back cover ═══════════ -->
+  <footer class="bc" data-page="064" data-cur-h="back cover">
+    <p class="bc-big reg" aria-label="get down."><span>GET</span><span>DOWN.</span></p>
+    <div class="slot slot--cut bc-mascot" data-img="HOME/lowkey.webp" data-note="DRAWING · lowkey, the shop mascot, lying on his stomach"></div>
+    <p class="bc-next"><em>次は</em>p.024 ground shots →<small>everyone who bought a pair, from their shoes</small></p>
+    <div class="bc-cols">
+      <p><a href="index.html">cover</a> · <a href="pairs.html">pairs</a> · <a href="ground-shots.html">ground shots</a> · <a href="the-floor.html">the floor</a> · <a href="visit.html">visit</a> · <a href="box.html">box</a></p>
+      <p class="mono">low angle · 2-18-5 nishi-shinsaibashi, osaka · 12:00 — 21:00, closed wed.</p>
+      <p class="mono">© <span class="js-year">2026</span> low angle · printed at four centimetres</p>
+      <p class="bc-sign">ghostly.grl ♥</p>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/Flip.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/pairs.js"></script>
+</body>
+</html>
+<!--
+        /\_/\
+       ( o.o )   the cat sleeps in the empty shoe box.
+        > ^ <    size 22. it fits.
+       /  ♥  \
+      (_|   |_)  ghostly.grl ♥
+-->

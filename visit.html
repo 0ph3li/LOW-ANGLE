@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<!--
+  ╭─────────────────────────────────────────────────────────────╮
+  │  LOW ANGLE vol.04 — p.052–063 · VISIT                       │
+  │  the way from the station, read off the pavement,           │
+  │  the week on one strip, and a slot on the floor.            │
+  │                                                             │
+  │  concept, design & code by ghostly.grl ♥                    │
+  ╰─────────────────────────────────────────────────────────────╯
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>visit — LOW ANGLE vol.04</title>
+  <meta name="description" content="来店. low angle faces triangle park in amerikamura, osaka. 2-18-5 nishi-shinsaibashi, 12:00 — 21:00, closed wednesdays. the way from three stations, what to look for on the ground, and a slot on the floor.">
+  <meta name="author" content="ghostly.grl">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Michroma&family=Mochiy+Pop+One&family=Bagel+Fat+One&family=Sedgwick+Ave+Display&family=Schibsted+Grotesk:wght@400..900&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/visit.css">
+</head>
+<body class="is-loading" data-page="visit">
+
+  <div class="cur" aria-hidden="true"><i class="cur-a"></i><span class="cur-l">これ!</span></div>
+
+  <!-- ═══════════ header ═══════════ -->
+  <header class="hd">
+    <a class="hd-logo" href="index.html" data-cur="cover"><b>LOW ANGLE</b><small>vol.04</small></a>
+    <nav class="hd-nav" aria-label="main">
+      <a href="pairs.html" data-cur="p.008"><span>01</span>pairs</a>
+      <a href="ground-shots.html" data-cur="p.024"><span>02</span>ground shots</a>
+      <a href="the-floor.html" data-cur="p.040"><span>03</span>the floor</a>
+      <a href="visit.html" data-cur="p.052"><span>04</span>visit</a>
+    </nav>
+    <div class="hd-r">
+      <p class="hd-page mono">p.<b class="js-page">052</b></p>
+      <a class="hd-box" href="box.html" data-cur="your box">box <b class="js-box">0</b></a>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ═══════════ p.052 · opener: VISIT, then the word lies down on the pavement ═══════════ -->
+    <section class="vop" data-page="052" data-cur-h="来店">
+      <p class="vop-n mono"><span>p.052 — 063</span><span>section 04</span></p>
+      <div class="vop-grid">
+        <div class="vop-l">
+          <p class="vop-kana" aria-hidden="true">来店</p>
+          <h1 class="vop-t reg" aria-label="visit"><span class="js-lie">VISIT</span></h1>
+          <p class="vop-lede">we're on the ground floor, facing triangle park in amerikamura. well, on the ground. you'll find us by looking down: everything on this page is what the pavement looks like on the way.</p>
+          <dl class="vop-dl">
+            <dt>add.</dt><dd>2-18-5 nishi-shinsaibashi, chūō-ku, osaka 542-0086</dd>
+            <dt>open</dt><dd>12:00 — 21:00 · closed wednesdays</dd>
+            <dt>now</dt><dd>osaka <b class="js-clock">--:--</b> · <span class="js-left">—</span></dd>
+          </dl>
+        </div>
+        <figure class="vop-ph">
+          <div class="slot" data-img="VISIT/front.jpg" data-note="PHOTO · inside the door: the moss wall of new arrivals, graffiti tags on white"></div>
+          <p class="vop-open burst"><span class="js-open">open</span></p>
+          <figcaption class="mono">←これ! first thing through the door: the moss wall. new pairs rest there a week.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ═══════════ p.054 · THE MAP: pick a station, the route is walked in footprints ═══════════ -->
+    <section class="mp" data-page="054" data-cur-h="アメ村地図">
+      <header class="mp-hd">
+        <h2 class="mp-t reg">THE WAY HERE<em>アメ村地図</em></h2>
+        <div class="mp-pick" role="radiogroup" aria-label="from which station">
+          <button class="mp-st is-on" role="radio" aria-checked="true" data-route="shin" data-cur="exit 7"><b>心斎橋</b>shinsaibashi</button>
+          <button class="mp-st" role="radio" aria-checked="false" data-route="yotsu" data-cur="exit 6"><b>四ツ橋</b>yotsubashi</button>
+          <button class="mp-st" role="radio" aria-checked="false" data-route="namba" data-cur="exit 25"><b>なんば</b>namba</button>
+        </div>
+      </header>
+
+      <div class="mp-wrap">
+        <div class="mp-map">
+          <svg class="mp-svg" viewBox="0 0 1000 700" role="img" aria-label="map of amerikamura: low angle faces triangle park">
+            <defs>
+              <pattern id="dots" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.3" fill="rgba(17,17,17,.18)"/></pattern>
+              <path id="sole" d="M0-13c5 0 6 5 6 9s-2 6-2 9 2 5 2 8-3 4-6 4-6-1-6-4 2-5 2-8-2-5-2-9 1-9 6-9z"/>
+            </defs>
+            <rect width="1000" height="700" fill="url(#dots)"/>
+            <!-- blocks -->
+            <g class="mp-blocks">
+              <rect x="150" y="40" width="190" height="120"/><rect x="370" y="40" width="360" height="120"/>
+              <rect x="150" y="200" width="190" height="105"/><rect x="370" y="200" width="360" height="105"/>
+              <rect x="150" y="355" width="190" height="175"/><rect x="580" y="355" width="150" height="175"/>
+              <rect x="150" y="580" width="190" height="90"/><rect x="370" y="580" width="360" height="90"/>
+              <rect x="790" y="40" width="190" height="630"/>
+            </g>
+            <!-- triangle park -->
+            <polygon class="mp-park" points="378,365 560,365 378,520"/>
+            <text class="mp-park-l" x="404" y="410">三角公園</text>
+            <text class="mp-park-s" x="404" y="430">triangle park</text>
+            <!-- streets -->
+            <g class="mp-names">
+              <text x="760" y="690" transform="rotate(-90 760 690)">御堂筋 midōsuji →</text>
+              <text x="120" y="690" transform="rotate(-90 120 690)">四つ橋筋 yotsubashi-suji</text>
+              <text x="160" y="186">長堀通 nagahori-dōri</text>
+              <text x="160" y="341">周防町筋 suō-machi-suji</text>
+              <text x="160" y="566">八幡筋 yawata-suji</text>
+            </g>
+            <!-- stations -->
+            <g class="mp-stations">
+              <g data-st="shin"><rect x="728" y="66" width="64" height="30"/><text x="760" y="86">M 7</text></g>
+              <g data-st="yotsu"><rect x="88" y="226" width="64" height="30"/><text x="120" y="246">Y 6</text></g>
+              <g data-st="namba"><rect x="728" y="640" width="64" height="30"/><text x="760" y="660">M 25</text></g>
+            </g>
+            <!-- the three ways (walked in soles, never drawn as a line) -->
+            <path class="mp-route" data-route="shin" d="M760,96 L760,330 L520,330 L520,370"/>
+            <path class="mp-route" data-route="yotsu" d="M120,256 L120,330 L520,330 L520,370"/>
+            <path class="mp-route" data-route="namba" d="M760,640 L760,555 L560,555 L560,420 L540,390"/>
+            <g class="mp-prints js-prints"></g>
+            <!-- the shop -->
+            <g class="mp-shop"><rect x="470" y="355" width="100" height="40"/><text x="520" y="382">LA</text></g>
+          </svg>
+          <p class="mp-scale mono">not to scale · drawn from the pavement</p>
+          <p class="mp-you"><b>you lie here</b>←これ!</p>
+        </div>
+
+        <aside class="mp-card">
+          <p class="mp-from mono js-from">from shinsaibashi · midōsuji line · exit 7</p>
+          <p class="mp-big"><b class="js-min">6</b><span>min</span></p>
+          <p class="mp-steps mono"><b class="js-steps">0</b> steps</p>
+          <ol class="mp-dir js-dir"></ol>
+          <a class="mp-gmaps btn btn--k" href="https://www.google.com/maps/search/?api=1&query=Triangle+Park+Amerikamura+Osaka" target="_blank" rel="noopener" data-cur="maps ↗">open in maps ↗</a>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ═══════════ p.056 · LOOK DOWN: four things on the pavement, picked up off the ground ═══════════ -->
+    <section class="ld4" data-page="056" data-cur-h="look down">
+      <header class="ld4-hd">
+        <h2 class="ld4-t reg">LOOK DOWN<em>目印</em></h2>
+        <p class="ld4-lede">nobody gives directions by the buildings round here. it's all on the ground. these four, in this order, and you're at our doormat.</p>
+      </header>
+      <div class="ld4-row">
+        <figure class="lk"><div class="lk-in"><div class="slot lk-ph" data-img="VISIT/manhole.jpg" data-note="PHOTO · the chūō-ku manhole cover: osaka castle, cherry blossom, waves"></div><figcaption><b>01</b><span>the castle lid</span>the manhole cover with osaka castle on it. turn left at it.</figcaption></div></figure>
+        <figure class="lk"><div class="lk-in"><div class="slot lk-ph" data-img="VISIT/tiles.jpg" data-note="PHOTO · yellow 6ft distance sticker on a green floor, yellow sneakers on the edge"></div><figcaption><b>02</b><span>the 6 ft dot</span>a yellow distance sticker from 2020 nobody ever peeled off. stand on it and look across: that's the park.</figcaption></div></figure>
+        <figure class="lk"><div class="lk-in"><div class="slot lk-ph" data-img="VISIT/steps.jpg" data-note="PHOTO · the tagged shutter by the park, someone sitting on the ledge with their feet out"></div><figcaption><b>03</b><span>the tag wall</span>the shutter on the park corner, tagged top to bottom. sit on the ledge, feet out: most ground shots happen here.</figcaption></div></figure>
+        <figure class="lk"><div class="lk-in"><div class="slot lk-ph" data-img="VISIT/doormat.jpg" data-note="PHOTO · our doormat that says GET LOWER, white sneakers on the terrazzo, from above"></div><figcaption><b>04</b><span>the doormat</span>it says "get lower". you made it. mind the cat.</figcaption></div></figure>
+      </div>
+    </section>
+
+    <!-- ═══════════ p.058 · HOURS: the week on one strip, a red line where osaka is now ═══════════ -->
+    <section class="hr" data-page="058" data-cur-h="営業時間">
+      <header class="hr-hd">
+        <h2 class="hr-t reg">HOURS<em>営業時間</em></h2>
+        <p class="hr-now"><span class="burst hr-burst"><span class="js-open">open</span></span><span class="hr-left js-left">—</span></p>
+      </header>
+      <div class="hr-week js-week" role="table" aria-label="opening hours, osaka time"></div>
+      <p class="hr-axis mono" aria-hidden="true"><span>00</span><span>06</span><span>12</span><span>18</span><span>24</span></p>
+      <p class="hr-note">wednesdays we stand up: stock day, nobody on the floor. every other day the camera's on the ground from noon until nine.</p>
+    </section>
+
+    <!-- ═══════════ p.060 · BOOK THE FLOOR: pick a slot, the counter printer feeds you a receipt ═══════════ -->
+    <section class="bk" id="book" data-page="060" data-cur-h="予約">
+      <div class="bk-l">
+        <h2 class="bk-t reg">BOOK THE FLOOR<em>予約</em></h2>
+        <p class="bk-lede">walk-ins are fine. but if you book, we'll have your size out of the back, the floor swept, and the camera on the ground when you arrive. forty minutes, one ground shot, free.</p>
+        <form class="bk-f js-form" novalidate>
+          <fieldset><legend class="mono">01 · day</legend><div class="bk-days js-days"></div></fieldset>
+          <fieldset><legend class="mono">02 · time</legend><div class="bk-times js-times"></div></fieldset>
+          <fieldset class="bk-two">
+            <label><span class="mono">03 · pairs to try</span>
+              <select name="pairs"><option value="1">1</option><option value="2" selected>2</option><option value="3">3</option><option value="4">4</option><option value="5">5 (max)</option></select>
+            </label>
+            <label><span class="mono">04 · name for the receipt</span><input name="name" type="text" maxlength="18" autocomplete="nickname" placeholder="kana" required></label>
+          </fieldset>
+          <p class="bk-box mono js-boxline"></p>
+          <button class="bk-go btn btn--r" type="submit" data-cur="print it">print my slot →</button>
+          <p class="bk-err mono js-err" role="alert"></p>
+        </form>
+      </div>
+      <div class="bk-r">
+        <div class="bk-printer" aria-hidden="true"><i></i><span class="mono">LOW ANGLE · counter printer</span></div>
+        <div class="bk-feed">
+          <div class="rc js-rc" aria-live="polite">
+            <div class="rc-in js-rc-in"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ p.062 · BEFORE YOU COME: the reader's questions ═══════════ -->
+    <section class="qa" data-page="062" data-cur-h="Q&amp;A">
+      <h2 class="qa-t reg">BEFORE YOU COME<em>来店前に</em></h2>
+      <dl class="qa-list">
+        <div><dt><b>Q.</b>do i have to lie down?</dt><dd><b>A.</b>no. but you'll want to. the floor's clean, it's mopped at noon and at six.</dd></div>
+        <div><dt><b>Q.</b>my size isn't on the shelf.</dt><dd><b>A.</b>ask gen. if it's not in the back either, we order it in: 取り寄せ, 3 to 10 days, no deposit.</dd></div>
+        <div><dt><b>Q.</b>tax free?</dt><dd><b>A.</b>yes, over ¥5,000, with your passport. at the counter, not online.</dd></div>
+        <div><dt><b>Q.</b>how can i pay?</dt><dd><b>A.</b>cash, cards, icoca and the other ic cards. no crypto, sorry, mika tried once.</dd></div>
+        <div><dt><b>Q.</b>dogs?</dt><dd><b>A.</b>dogs yes. the black cat from next door sometimes no. she's not ours, we just feed her.</dd></div>
+        <div><dt><b>Q.</b>do i get the ground shot if i don't buy?</dt><dd><b>A.</b>no. but you can sit on the tag wall ledge and watch us shoot someone else's.</dd></div>
+      </dl>
+    </section>
+
+  </main>
+
+  <!-- ═══════════ back cover ═══════════ -->
+  <footer class="bc" data-page="064" data-cur-h="back cover">
+    <p class="bc-big reg" aria-label="get down."><span>GET</span><span>DOWN.</span></p>
+    <div class="slot slot--cut bc-mascot" data-img="HOME/lowkey.webp" data-note="DRAWING · lowkey, the shop mascot, lying on his stomach"></div>
+    <a class="bc-next" href="box.html"><em>最後に</em>your box →<small>every pair you picked, in one box</small></a>
+    <div class="bc-cols">
+      <p><a href="index.html">cover</a> · <a href="pairs.html">pairs</a> · <a href="ground-shots.html">ground shots</a> · <a href="the-floor.html">the floor</a> · <a href="visit.html">visit</a> · <a href="box.html">box</a></p>
+      <p class="mono">low angle · 2-18-5 nishi-shinsaibashi, osaka · 12:00 — 21:00, closed wed.</p>
+      <p class="mono">© <span class="js-year">2026</span> low angle · printed at four centimetres</p>
+      <p class="bc-sign">ghostly.grl ♥</p>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/visit.js"></script>
+</body>
+</html>
+<!--
+        /\_/\
+       ( o.o )   the cat from next door. not ours.
+        > ^ <    we just feed her. she sits on the doormat.
+       /  ♥  \
+      (_|   |_)  ghostly.grl ♥
+-->

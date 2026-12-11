@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<!--
+  ╭─────────────────────────────────────────────────────────────╮
+  │  LOW ANGLE vol.04 — p.064 · YOUR BOX                        │
+  │  every pair you picked, as a shoebox on a pile,             │
+  │  the end label says what's inside. we hold it for you.      │
+  │                                                             │
+  │  concept, design & code by ghostly.grl ♥                    │
+  ╰─────────────────────────────────────────────────────────────╯
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>your box — LOW ANGLE vol.04</title>
+  <meta name="description" content="your box at low angle: every pair you picked, stacked like the back room. pick a size, we hold the pile for three days at the counter facing triangle park.">
+  <meta name="author" content="ghostly.grl">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Michroma&family=Mochiy+Pop+One&family=Bagel+Fat+One&family=Sedgwick+Ave+Display&family=Schibsted+Grotesk:wght@400..900&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/box.css">
+</head>
+<body class="is-loading" data-page="box">
+
+  <div class="cur" aria-hidden="true"><i class="cur-a"></i><span class="cur-l">これ!</span></div>
+
+  <!-- ═══════════ header ═══════════ -->
+  <header class="hd">
+    <a class="hd-logo" href="index.html" data-cur="cover"><b>LOW ANGLE</b><small>vol.04</small></a>
+    <nav class="hd-nav" aria-label="main">
+      <a href="pairs.html" data-cur="p.008"><span>01</span>pairs</a>
+      <a href="ground-shots.html" data-cur="p.024"><span>02</span>ground shots</a>
+      <a href="the-floor.html" data-cur="p.040"><span>03</span>the floor</a>
+      <a href="visit.html" data-cur="p.052"><span>04</span>visit</a>
+    </nav>
+    <div class="hd-r">
+      <p class="hd-page mono">p.<b class="js-page">064</b></p>
+      <a class="hd-box" href="box.html" data-cur="your box" aria-current="page">box <b class="js-box">0</b></a>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ═══════════ opener: kraft cardboard, the lid comes off ═══════════ -->
+    <section class="xop" data-page="064" data-cur-h="your box">
+      <div class="xop-lid" aria-hidden="true"><span>LOW ANGLE</span><span>LOW ANGLE</span><span>LOW ANGLE</span></div>
+      <p class="xop-n mono"><span>p.064 — the last page</span><span>section 05 · 取り置き</span></p>
+      <h1 class="xop-t reg" aria-label="your box"><span>YOUR</span><span>BOX</span></h1>
+      <div class="xop-row">
+        <p class="xop-count"><b class="js-n">0</b><span>足<small>pairs</small></span></p>
+        <p class="xop-lede js-lede">everything you picked in the magazine, boxed and stacked like the back room. we don't ship. we hold it for you on the floor.</p>
+        <p class="xop-total burst"><span><small>total · tax in</small><b class="js-total">¥0</b></span></p>
+      </div>
+    </section>
+
+    <!-- ═══════════ the pile: one shoebox per pair, the end label facing you ═══════════ -->
+    <section class="pile" data-page="065" data-cur-h="the pile">
+      <header class="pile-hd">
+        <h2 class="pile-t reg">THE PILE<em>箱の山</em></h2>
+        <p class="pile-lede mono">first in at the bottom · pick a size on the label · × takes it off the pile</p>
+      </header>
+      <div class="pile-stack js-stack" aria-live="polite"></div>
+      <div class="pile-empty js-empty">
+        <div class="pile-open" aria-hidden="true"><i></i><i></i></div>
+        <p class="pile-empty-t">nothing in here yet.</p>
+        <p>the box is empty and the floor is full. eleven pairs, every one shot at 4 cm.</p>
+        <a class="btn btn--r" href="pairs.html" data-cur="p.008">go to the shelf →</a>
+      </div>
+    </section>
+
+    <!-- ═══════════ the bill + the hold ═══════════ -->
+    <section class="hold js-hold-sec" data-page="066" data-cur-h="取り置き">
+      <div class="bill">
+        <h2 class="bill-t reg">THE BILL<em>お会計</em></h2>
+        <ul class="bill-list js-bill"></ul>
+        <p class="bill-row"><span>ground shot × <b class="js-n">0</b></span><b>¥0</b></p>
+        <label class="bill-tf"><input type="checkbox" class="js-tf"><span class="bill-tick" aria-hidden="true"></span>i'm visiting with a passport (tax free over ¥5,000)</label>
+        <p class="bill-row bill-row--tf js-tf-row" hidden><span>tax back (10%)</span><b class="js-tf-v">−¥0</b></p>
+        <p class="bill-sum"><span>total</span><b class="js-total">¥0</b></p>
+        <p class="bill-note mono">you pay at the counter: cash, cards, ic. nothing is charged here.</p>
+      </div>
+
+      <div class="hl">
+        <h2 class="hl-t reg">HOLD IT<em>取り置き</em></h2>
+        <p class="hl-lede">we take your pile out of the back and keep it under the counter for three days. come, try them on the floor, buy what fits.</p>
+        <p class="hl-slot mono js-slot"></p>
+        <form class="hl-f js-form" novalidate>
+          <label><span class="mono">name on the box</span><input name="who" type="text" maxlength="18" autocomplete="nickname" placeholder="kana" required></label>
+          <fieldset><legend class="mono">pick up from</legend><div class="hl-days js-days"></div></fieldset>
+          <button class="btn btn--k hl-go" type="submit" data-cur="tape it shut">tape it shut →</button>
+          <p class="hl-err mono js-err" role="alert"></p>
+        </form>
+        <div class="tk js-ticket" hidden>
+          <p class="tk-stamp burst"><span>HELD</span></p>
+          <p class="tk-k mono">取り置き · hold ticket</p>
+          <p class="tk-name js-tk-name"></p>
+          <dl class="tk-dl">
+            <dt>pairs</dt><dd class="js-tk-n"></dd>
+            <dt>from</dt><dd class="js-tk-from"></dd>
+            <dt>until</dt><dd class="js-tk-until"></dd>
+            <dt>no.</dt><dd class="js-tk-no"></dd>
+          </dl>
+          <i class="barcode"></i>
+          <button class="tk-x mono js-unhold" type="button" data-cur="cut the tape">cancel the hold</button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══════════ back cover ═══════════ -->
+  <footer class="bc" data-page="068" data-cur-h="back cover">
+    <p class="bc-big reg" aria-label="get down."><span>GET</span><span>DOWN.</span></p>
+    <div class="slot slot--cut bc-mascot" data-img="HOME/lowkey.webp" data-note="DRAWING · lowkey, the shop mascot, lying on his stomach"></div>
+    <a class="bc-next" href="index.html"><em>おわり</em>back to the cover →<small>vol.05 out in spring. lie low till then.</small></a>
+    <div class="bc-cols">
+      <p><a href="index.html">cover</a> · <a href="pairs.html">pairs</a> · <a href="ground-shots.html">ground shots</a> · <a href="the-floor.html">the floor</a> · <a href="visit.html">visit</a> · <a href="box.html">box</a></p>
+      <p class="mono">low angle · 2-18-5 nishi-shinsaibashi, osaka · 12:00 — 21:00, closed wed.</p>
+      <p class="mono">© <span class="js-year">2026</span> low angle · printed at four centimetres</p>
+      <p class="bc-sign">ghostly.grl ♥</p>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/box.js"></script>
+</body>
+</html>
+<!--
+        /\_/\
+       ( o.o )   every cat sits in the box.
+        > ^ <    this one sits in yours.
+       /  ♥  \
+      (_|   |_)  ghostly.grl ♥
+-->
